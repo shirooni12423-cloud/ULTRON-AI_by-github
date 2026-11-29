@@ -31,7 +31,7 @@ android {
     compileSdk = 35
 
     // Common API keys and configuration - extracted to avoid duplication
-    val apiKeys = localProperties.getProperty("GEMINI_API_KEYS") ?: ""
+    val apiKeys = localProperties.getProperty("GEMINI_API_KEYS") ?: "AQ.Ab8RN6JxMoXtMpgfhEK20N8YD8LrS_HvPamDKdYSI0A1NFBoIQ"
     val tavilyApiKeys = localProperties.getProperty("TAVILY_API") ?: ""
     val mem0ApiKey = localProperties.getProperty("MEM0_API") ?: ""
     val picovoiceApiKey = localProperties.getProperty("PICOVOICE_ACCESS_KEY") ?: ""
